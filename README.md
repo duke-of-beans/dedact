@@ -4,7 +4,7 @@ Forensic PDF analysis: de-redaction detection, document extraction, metadata ana
 
 ## The problem
 
-Redacted documents are common in FOIA releases, legal discovery, and investigative research — and redaction is applied inconsistently. Text sometimes survives underneath a black box that was meant to hide it; metadata sometimes reveals what the visible content doesn't; the same entity sometimes appears under slightly different names across a document set with no obvious link between them.
+Redacted documents are common in FOIA releases, legal discovery, and investigative research: and redaction is applied inconsistently. Text sometimes survives underneath a black box that was meant to hide it; metadata sometimes reveals what the visible content doesn't; the same entity sometimes appears under slightly different names across a document set with no obvious link between them.
 
 ## What it does
 
